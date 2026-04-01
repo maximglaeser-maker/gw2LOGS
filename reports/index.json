@@ -1,0 +1,29 @@
+{
+  "colorPalette": "amber-warm",
+  "glassSurfaces": false,
+  "entries": [
+    {
+      "id": "20260401-041239-9pdq",
+      "title": "Rizem Withthe Tizim",
+      "commanders": [
+        "Rizem Withthe Tizim"
+      ],
+      "dateStart": "2026-04-01T02:12:39.000Z",
+      "dateEnd": "2026-04-01T03:04:28.000Z",
+      "dateLabel": "4/1/2026, 4:12:39 AM - 4/1/2026, 5:04:28 AM",
+      "url": "https://maximglaeser-maker.github.io/gw2LOGS/?report=20260401-041239-9pdq",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Edge of the Mists",
+            "value": 27,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 13,
+        "avgEnemySize": 11
+      }
+    }
+  ]
+}
