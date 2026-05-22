@@ -1,7 +1,46 @@
 {
   "colorPalette": "amber-warm",
   "glassSurfaces": false,
+  "glassmorphic": false,
   "entries": [
+    {
+      "id": "20260522-075057-pqql",
+      "title": "Mrs Umezawa",
+      "commanders": [
+        "Mrs Umezawa"
+      ],
+      "dateStart": "2026-05-22T05:50:57.000Z",
+      "dateEnd": "2026-05-22T06:19:30.000Z",
+      "dateLabel": "5/22/2026, 7:50:57 AM - 5/22/2026, 8:19:30 AM",
+      "url": "https://MaximMemegun.github.io/gw2LOGS/?report=20260522-075057-pqql",
+      "summary": {
+        "borderlandsPct": 0.4489795918367347,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 27,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 10,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 8,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 4,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 10,
+        "avgEnemySize": 23
+      }
+    },
     {
       "id": "20260401-041239-9pdq",
       "title": "Rizem Withthe Tizim",
