@@ -4,6 +4,34 @@
   "glassmorphic": false,
   "entries": [
     {
+      "id": "20260705-031524-mpdf",
+      "title": "Mrs Umezawa",
+      "commanders": [
+        "Mrs Umezawa"
+      ],
+      "dateStart": "2026-07-05T01:15:24.000Z",
+      "dateEnd": "2026-07-05T03:08:38.000Z",
+      "dateLabel": "7/5/2026, 3:15:24 AM - 7/5/2026, 5:08:38 AM",
+      "url": "https://MaximMemegun.github.io/gw2LOGS/?report=20260705-031524-mpdf",
+      "summary": {
+        "borderlandsPct": 0.19672131147540983,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 49,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 12,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 21
+      }
+    },
+    {
       "id": "20260522-075057-pqql",
       "title": "Mrs Umezawa",
       "commanders": [
