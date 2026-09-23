@@ -2,7 +2,37 @@
   "colorPalette": "amber-warm",
   "glassSurfaces": false,
   "glassmorphic": false,
+  "axiDesign": false,
   "entries": [
+    {
+      "id": "20260923-041210-4ea3",
+      "title": "Mrs Umezawa, Trásh Can",
+      "commanders": [
+        "Mrs Umezawa",
+        "Trásh Can"
+      ],
+      "guild": {
+        "id": "95708762-3C54-F011-81AC-95DFE50946EB",
+        "name": "Hazardous Guild",
+        "tag": "HZRD"
+      },
+      "dateStart": "2026-09-23T02:12:10.000Z",
+      "dateEnd": "2026-09-23T02:59:48.289Z",
+      "dateLabel": "9/23/2026, 4:12:10 AM - 9/23/2026, 4:59:48 AM",
+      "url": "https://MaximMemegun.github.io/gw2LOGS/?report=20260923-041210-4ea3",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Edge of the Mists",
+            "value": 14,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 14,
+        "avgEnemySize": 13
+      }
+    },
     {
       "id": "20260705-031524-mpdf",
       "title": "Mrs Umezawa",
